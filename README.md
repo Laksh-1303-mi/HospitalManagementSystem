@@ -10,6 +10,8 @@ Hospital Management System developed using Java Swing, JDBC and MySQL.
   5. Prescription Management
   6. Billing System
   7. PDF Report Generation
+  8. Search Functionality
+  9. Dashboard Statistics
      
 **Technologies**
 
@@ -23,11 +25,14 @@ Hospital Management System developed using Java Swing, JDBC and MySQL.
   2. Create Database
 
 **Prerequistes**
+Install the following software:
   1. Java JDK 17 or later
-  2. MySQL 8.0
-  3. Maven
-  4. NetBeans
+  2. MySQL Server 8.0
+  3. MySQL Workbench
+  4. Maven
+  5. NetBeans IDE
 
 **Setup**
   1. Clone the Repository
 
+git clone https://github.com/Laksh-1303-mi/HospitalManagementSystem.git
