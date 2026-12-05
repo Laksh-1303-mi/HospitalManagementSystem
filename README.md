@@ -13,14 +13,21 @@ Hospital Management System developed using Java Swing, JDBC and MySQL.
      
 **Technologies**
 
-  1.Java
-  2.Swing
-  3.JDBC
-  4.MySQL
-  5.iTextPDF
+  1. Java
+  2. Swing
+  3. JDBC
+  4. iTextPDF
 
-**Database Setup**
+**DATABASE Setup**
+  1. Open MySQL Workbench
+  2. Create Database
 
-  1.Open MySQL Workbench
-  2.Create Database
-  
+**Prerequistes**
+  1. Java JDK 17 or later
+  2. MySQL 8.0
+  3. Maven
+  4. NetBeans
+
+**Setup**
+  1. Clone the Repository
+
