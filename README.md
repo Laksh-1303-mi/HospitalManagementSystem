@@ -1,5 +1,7 @@
 **Hospital Management System**
+
 Hospital Management System developed using Java Swing, JDBC and MySQL.
+
 **Features**
   1. Patient Management
   2. Doctor Management
