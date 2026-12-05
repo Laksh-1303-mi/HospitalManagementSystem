@@ -10,12 +10,17 @@ Hospital Management System developed using Java Swing, JDBC and MySQL.
   5. Prescription Management
   6. Billing System
   7. PDF Report Generation
+     
 **Technologies**
+
   1.Java
   2.Swing
   3.JDBC
   4.MySQL
   5.iTextPDF
+
 **Database Setup**
+
   1.Open MySQL Workbench
-  2.Create a database
+  2.Create Database
+  
